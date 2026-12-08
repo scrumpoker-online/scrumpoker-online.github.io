@@ -1070,6 +1070,7 @@ const botaoLimpar =
 botaoLimpar.addEventListener("click", async () => {
 
   if (!conectado) return;
+  if (resultadosDiv.style.display == "none") { alert("A votação já está limpa."); return; }
 
   const confirmar = confirm(
     "Deseja apagar todos os votos e reiniciar a votação?"
